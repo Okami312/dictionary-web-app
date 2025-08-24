@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dictionary Web App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <nav>
+    <div>
+      <img src="./images/logo.svg" />
+    </div>
+
+    <div class="navbar-container">
+
+      <button class="change-font-page">
+        Sans Serif
+        <img src="./images/icon-arrow-down.svg">
+      </button>
+
+      <div class="font-menu-selection">
+        <button>Sans Serif</button>
+        <button>Serif</button>
+        <button>Mono</button>
+      </div>
+
+      <div class="theme-switch-container">
+        <button class="theme-switch"><img src="./images/icon-moon.svg" />
+        </button>
+      </div>
+    </div>
+
+  </nav>
+
+  <!-- main section -->
+  <main>
+
+    <form class="search-word-form">
+      <div class="search-bar-container">
+        <input class="search-word-input" type="text" placeholder="Search for any word…" name="keyword" />
+        <button type="submit" class="search-word-button">
+          <span class="search-icon-container search-icon">
+            <img src="./images/icon-search.svg" />
+          </span>
+          <div class="spinner hide search-word-spinner"></div>
+        </button>
+      </div>
+    </form>
+
+    <div class="error-message hide">Whoops, can't be empty...</div>
+
+    <div class="word-not-found hide">
+      <p>😕</p>
+      <h3>No Definitions Found</h3>
+      <p>
+        Sorry pal, we couldn't find definitions for the word you were looking
+        for. You can try the search again at later time or head to the web
+        instead.
+      </p>
+    </div>
+
+    <div class="results-container hide"></div>
+
+  </main>
+  <script src="./script.js"></script>
+</body>
+
+</html>
